@@ -9,6 +9,7 @@ export DEBUG="$(bashio::config 'debug')"
 export HTTP_PORT="$(bashio::config 'http_port')"
 export HTTPS_PORT="$(bashio::config 'https_port')"
 export IP="$(bashio::config 'ip')"
+export BIND_IP="$(bashio::config 'bind_ip')"
 
 
 export NO_SERVE_HTTPS="$(bashio::config 'no_serve_https')"
