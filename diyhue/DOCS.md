@@ -59,6 +59,13 @@ You have to set this value to true if you are running hassio under https. Hassio
 
 Valid values: `false`, `true`.
 
+### Option: `ip`
+
+The IP address the emulated bridge advertises to apps (discovery / reported config). Leave empty to auto-detect the host IP. Set it if your host has multiple interfaces and auto-detection picks the wrong one, or when running in Docker bridge-network mode.
+
+### Option: `bind_ip`
+
+The IP address the HTTP/HTTPS servers bind (listen) on. Leave empty (default) to listen on all interfaces (`0.0.0.0`) — same as before. Set a specific host IP to bind only that interface, so the bridge can coexist with another service holding port 443 on a different IP of the same host (e.g. Tailscale Serve/Funnel on the tailnet interface while the bridge uses 443 on the LAN).
 
 ## Sidepanel Link
 
