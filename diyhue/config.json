@@ -30,7 +30,8 @@
         "no_serve_https": false,
         "http_port": 80,
         "https_port": 443,
-        "ip": ""
+        "ip": "",
+        "bind_ip": ""
     },
     "schema": {
         "config_path": "str",
@@ -39,6 +40,7 @@
         "no_serve_https": "bool",
         "http_port": "int",
         "https_port": "int",
-        "ip": "str"
+        "ip": "str",
+        "bind_ip": "str"
     }
 }
